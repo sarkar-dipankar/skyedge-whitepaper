@@ -55,6 +55,25 @@ The $SKYE token serves as the vital force of the ecosystem:
   - Team & Advisors (vested)
   - Reserve Fund
 
+## Project Documentation
+
+For comprehensive implementation plans, roadmaps, and technical guides, see our [**Project Documentation**](docs/):
+
+### Strategic Planning
+- **[Project Roadmap](docs/roadmap.md)** - Complete timeline from foundation to maturity
+- **[Development Phases](docs/development-phases.md)** - Detailed sprint-by-sprint implementation plan
+
+### Technical Guides
+- **[Technical Architecture](docs/technical-architecture.md)** - System design, components, and infrastructure
+- **[Node Deployment Plan](docs/node-deployment.md)** - Guide for running Skyedge nodes
+- **[Security & Compliance](docs/security-compliance.md)** - Security measures and regulatory compliance
+
+### Economic & DeFi Strategy
+- **[Tokenomics Implementation](docs/tokenomics-implementation.md)** - $SKYE token distribution and economics
+- **[DeFi Integration Roadmap](docs/defi-integration.md)** - Strategy for DeFi ecosystem integration
+
+The documentation provides relative timelines, technical specifications, and detailed implementation strategies for all aspects of the Skyedge platform.
+
 ## Building the PDF
 
 ### Prerequisites
