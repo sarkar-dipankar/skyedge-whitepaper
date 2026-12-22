@@ -151,6 +151,12 @@ Skyedge is designed with compliance in mind:
 - **[Dipankar Sarkar](https://www.dipankar.name)** - dipankar@cryptuon.com
 - **Shaleen Mathur** - shaleen@knowlcom.com
 
+## Releasing
+
+1. Update `CHANGELOG.md`: move the `[Unreleased]` entries under a new `## [X.Y.Z] - YYYY-MM-DD` heading.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The Release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
 ## License
 
 Copyright © 2025 Skyedge. All rights reserved.
