@@ -52,7 +52,7 @@ We welcome contributions from the community. Please refer to our contribution gu
 
 ## Contact
 
-- **Dipankar Sarkar** - dipankar@cryptuon.com
+- **Dipankar Sarkar**
 - **Shaleen Mathur** - shaleen@knowlcom.com
 
 ---

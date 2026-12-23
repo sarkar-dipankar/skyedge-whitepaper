@@ -148,7 +148,7 @@ Skyedge is designed with compliance in mind:
 
 ## Authors
 
-- **[Dipankar Sarkar](https://www.dipankar.name)** - dipankar@cryptuon.com
+- **[Dipankar Sarkar](https://www.dipankar.name)**
 - **Shaleen Mathur** - shaleen@knowlcom.com
 
 ## Releasing
